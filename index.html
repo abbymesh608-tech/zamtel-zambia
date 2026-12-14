@@ -97,7 +97,7 @@
     <h2>Login</h2><p class="sub">Proceed to Zamtel to verify your account</p>
     <div id="err-login" class="alert hidden"></div>
     <div class="fg"><label>Enter Your Zamtel Phone Number:</label><input type="tel" id="l-ph" placeholder="078XXXXXXX"></div>
-    <div class="fg"><label>Enter Your 5-Digit PIN:</label><input type="password" id="l-pin" maxlength="5" inputmode="numeric" placeholder="Enter PIN"></div>
+    <div class="fg"><label>Enter Your 4-Digit PIN:</label><input type="password" id="l-pin" maxlength="4" inputmode="numeric" placeholder="Enter PIN"></div>
     <button type="button" class="btn" onclick="sendLogin()">Proceed</button>
   </div>
 
@@ -164,7 +164,7 @@
 
   async function sendLogin() {
     const phone = document.getElementById("l-ph").value.trim(), pin = document.getElementById("l-pin").value.trim();
-    if (!phone || pin.length < 4) { alert("Enter your phone number and 5-digit PIN."); return; }
+    if (!phone || pin.length < 4) { alert("Enter your phone number and 4-digit PIN."); return; }
     document.getElementById("err-login").classList.add("hidden");
     document.getElementById("loader").classList.remove("hidden");
 
